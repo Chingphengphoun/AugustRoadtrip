@@ -1,0 +1,273 @@
+\documentclass[11pt]{article}
+
+% ============================================================
+%  DAKOTAS CAMPING LOOP - 8 DAY ITINERARY
+%  Paste this whole file into a new Overleaf project (main.tex).
+%  To add photos: upload images into an "images/" folder, then
+%  uncomment the \includegraphics line above each placeholder box
+%  and delete the matching \tripimg{...} line.
+% ============================================================
+
+\usepackage[margin=0.9in]{geometry}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+% ---------- colours ----------
+\definecolor{trailgreen}{HTML}{0F6E56}
+\definecolor{trailteal}{HTML}{1D9E75}
+\definecolor{trailcoral}{HTML}{D85A30}
+\definecolor{trailamber}{HTML}{BA7517}
+\definecolor{slate}{HTML}{2C2C2A}
+\definecolor{lightgrey}{HTML}{F1EFE8}
+
+% ---------- section styling ----------
+\titleformat{\section}{\Large\bfseries\color{trailgreen}}{}{0em}{}[\vspace{-6pt}\color{trailteal}\rule{\linewidth}{1pt}]
+\titleformat{\subsection}{\large\bfseries\color{slate}}{}{0em}{}
+
+% ---------- header / footer ----------
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\lhead{\small\color{trailgreen}Dakotas Camping Loop}
+\rhead{\small\color{trailgreen}8 Days $\cdot$ MN $\to$ SD $\to$ WY $\to$ MT $\to$ ND}
+\cfoot{\small\thepage}
+
+% ---------- image placeholder ----------
+% #1 = caption text, #2 = suggested filename, #3 = free source
+\newcommand{\tripimg}[3]{%
+\begin{center}
+\setlength{\fboxsep}{0pt}%
+\fcolorbox{trailteal}{lightgrey}{%
+\begin{minipage}[c][2.8cm][c]{0.86\linewidth}\centering
+{\itshape\color{slate} #1}\\[5pt]
+{\footnotesize\ttfamily images/#2}\quad{\footnotesize\itshape(replace; free source: #3)}
+\end{minipage}}
+\end{center}}
+
+% ---------- tip box ----------
+\newtcolorbox{tipbox}[1]{colback=trailteal!7,colframe=trailteal!75!black,
+coltitle=white,fonttitle=\bfseries,title=#1,boxrule=0.6pt,arc=2pt,
+left=7pt,right=7pt,top=5pt,bottom=5pt}
+
+\newtcolorbox{warnbox}[1]{colback=trailcoral!8,colframe=trailcoral!85!black,
+coltitle=white,fonttitle=\bfseries,title=#1,boxrule=0.6pt,arc=2pt,
+left=7pt,right=7pt,top=5pt,bottom=5pt}
+
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=3pt}
+
+% ============================================================
+\begin{document}
+
+% ---------- title ----------
+\begin{center}
+{\Huge\bfseries\color{trailgreen} Dakotas Camping Loop}\\[6pt]
+{\large\color{slate} An 8-day road trip from Minneapolis through South Dakota,\\
+Wyoming, Montana, and North Dakota}\\[10pt]
+{\color{trailcoral}\rule{0.5\linewidth}{1.5pt}}\\[8pt]
+{\normalsize Best window: depart on or after \textbf{August 17} to clear the Sturgis Rally\\
+Roughly 5 hours of driving per day $\cdot$ Tent and RV friendly}
+\end{center}
+
+\vspace{6pt}
+
+\begin{warnbox}{Time it right: the Sturgis Rally}
+The Sturgis Motorcycle Rally runs \textbf{August 7--16, 2026}. More than half a million
+people fill the Black Hills, exactly where Mount Rushmore, Custer State Park, and your best
+campgrounds sit. Campsites book out months ahead and prices spike. \textbf{Start on or after
+August 17} to get the same scenery with open sites and normal prices. No other event in your
+August window conflicts.
+\end{warnbox}
+
+\vspace{4pt}
+
+% ---------- route summary ----------
+\section*{\color{trailgreen}Route at a glance}
+\renewcommand{\arraystretch}{1.3}
+\begin{longtable}{@{}c >{\raggedright\arraybackslash}p{5.3cm} c >{\raggedright\arraybackslash}p{4.6cm}@{}}
+\toprule
+\textbf{Day} & \textbf{Route} & \textbf{Drive} & \textbf{Campsite} \\
+\midrule
+\endhead
+1 & Minneapolis $\to$ Chamberlain, SD & 4.5 hr & American Creek Campground \\
+2 & Chamberlain $\to$ Badlands NP & 2.5 hr & Cedar Pass Campground \\
+3 & Badlands $\to$ Black Hills (Hill City) & 2 hr & Black Hills Sawtooth \\
+4 & Custer State Park (no transfer) & local & Black Hills Sawtooth \\
+5 & Black Hills $\to$ Devils Tower, WY & 3 hr* & Belle Fourche River \\
+6 & Devils Tower $\to$ Medora via Glendive, MT & 4 hr & Cottonwood (TRNP) \\
+7 & Medora $\to$ Bismarck, ND & 2.5 hr** & General Sibley Park \\
+8 & Bismarck $\to$ Minneapolis & 7.5 hr & Home \\
+\bottomrule
+\end{longtable}
+{\footnotesize *Includes the Spearfish Canyon detour. **Add about 1.5 hr if you drive the Enchanted Highway.}
+
+\vspace{6pt}
+
+% ============================================================
+\newpage\newpage\section{Day 1 \textnormal{\color{slate}\large -- Minneapolis to Chamberlain, SD}}
+Head west on I-90. Break the drive at the \textbf{Mitchell Corn Palace}, a building covered in
+crop-art murals. Reach Chamberlain by late afternoon and set up on the Missouri River.
+
+\subsection*{New detour: Dignity of Earth and Sky}
+A 50-foot stainless steel sculpture of a Lakota woman stands on the bluff at Chamberlain,
+steps from your campsite. It is one of the most photographed spots in the state and is lit
+after dark. Near-zero detour.
+
+\textbf{Camp:} American Creek Campground, riverside tent and RV sites, clean facilities. Phone 605-234-5151.
+
+\vspace{1em}
+\includegraphics[width=0.86\linewidth]{images/dignity-of-earth-and-sky-honors-south-dakotas-native-american-roots-1-1694321135.jpg}
+% \tripimg{Dignity of Earth and Sky, Chamberlain, overlooking the Missouri River}{dignity.jpg}{Wikimedia Commons}
+
+
+% ============================================================
+\newpage\section{Day 2 \textnormal{\color{slate}\large -- Chamberlain to Badlands National Park}}
+A short drive west. Stop at \textbf{Wall Drug} for kitsch and a snack, then drive the
+\textbf{Badlands Loop Road} in late afternoon for the best light on the spires.
+
+\subsection*{New detour: Minuteman Missile National Historic Site}
+Right at the I-90 exit by the Badlands northeast entrance. Tour a real Cold War launch
+control center and visitor center. It sits on your path with almost no added driving.
+
+\textbf{Camp:} Cedar Pass Campground, inside the park. Rock formations from your site, evening
+ranger talks, and amphitheater stargazing. Coin showers, electric only. Reserve early.
+
+\includegraphics[width=0.76\linewidth]{images/badlands-national-park-big-badlands-overlook.jpg}
+% \tripimg{Badlands National Park, layered rock spires and prairie}{badlands.jpg}{NPS, public domain}
+
+\includegraphics[width=0.76\linewidth]{images/minuteman.jpg}
+% \tripimg{Minuteman Missile launch control facility}{minuteman.jpg}{NPS, public domain}
+
+% ============================================================
+\newpage\section{Day 3 \textnormal{\color{slate}\large -- Badlands to the Black Hills}}
+Drive to Hill City, set up camp, then watch the evening lighting at \textbf{Mount Rushmore}.
+
+\textbf{Camp:} Black Hills Sawtooth Campground and Cabins, near Hill City. Highly rated, helpful
+hosts, central base for the next two days. Phone 605-430-0929.
+
+\includegraphics[width=0.86\linewidth]{images/rushmore.jpg}
+% \tripimg{Mount Rushmore National Memorial}{rushmore.jpg}{NPS, public domain}
+
+% ============================================================
+\newpage\section{Day 4 \textnormal{\color{slate}\large -- Custer State Park (no transfer day)}}
+A full day in the Black Hills with no long drive. Cover the \textbf{Wildlife Loop Road} for
+bison, the \textbf{Needles Highway} and \textbf{Iron Mountain Road} for granite spires and
+tunnel views of Rushmore, plus \textbf{Crazy Horse Memorial} and \textbf{Wind Cave National Park}.
+
+\subsection*{New detour: Sylvan Lake and Cathedral Spires}
+Inside Custer State Park, so it costs nothing extra. Sylvan Lake is the most photographed
+scenery in the Black Hills. The Black Elk Peak trail starts here if you want the highest
+summit between the Rockies and the Pyrenees.
+
+\textbf{Camp:} Black Hills Sawtooth (second night).
+
+\includegraphics[width=0.76\linewidth]{images/sylvanlake.jpg}
+% \tripimg{Sylvan Lake, Custer State Park}{sylvanlake.jpg}{Wikimedia Commons}
+
+\includegraphics[width=0.76\linewidth]{images/wildlifeloop.jpg}
+% \tripimg{Bison on the Custer State Park Wildlife Loop}{wildlifeloop.jpg}{Wikimedia Commons}
+
+% ============================================================
+\newpage\section{Day 5 \textnormal{\color{slate}\large -- Black Hills to Devils Tower, WY}}
+\subsection*{New detour: Spearfish Canyon Scenic Byway}
+Start the morning by driving north through \textbf{Spearfish Canyon}, where limestone cliffs
+and waterfalls like \textbf{Roughlock Falls} and \textbf{Bridal Veil Falls} sit just off the
+road. Trails from the pullouts reach the falls quickly. Adds about an hour, then continue
+west to Wyoming.
+
+Reach \textbf{Devils Tower} by midday and hike the 1.3-mile Tower Trail around the base.
+
+\textbf{Camp:} Belle Fourche River Campground, inside the monument. About \$20 per night, Tower
+views from most sites, first come first served, so arrive before 1 PM. No showers.
+
+\includegraphics[width=0.86\linewidth]{images/spearfish.jpg}
+% \tripimg{Roughlock Falls, Spearfish Canyon}{spearfish.jpg}{Wikimedia Commons}
+
+\includegraphics[width=0.86\linewidth]{images/devilstower.jpg}
+% \tripimg{Devils Tower National Monument, Wyoming}{devilstower.jpg}{NPS, public domain}
+
+% ============================================================
+\newpage\section{Day 6 \textnormal{\color{slate}\large -- Devils Tower to Medora via Glendive, MT}}
+Three states in one day. Drive north about 2.5 hours to \textbf{Makoshika State Park} in
+Glendive, Montana, the state's largest park, full of badlands formations and dinosaur fossils.
+Hike Cap Rock and Twin Sisters and take the scenic drive, about 2 to 3 hours on site. The
+visitor center closes at 5 PM, so leave Devils Tower by mid-morning.
+
+Then continue about an hour east on I-94 to \textbf{Medora} and \textbf{Theodore Roosevelt
+National Park}. Drive the 36-mile scenic loop and stop at \textbf{Painted Canyon Overlook}.
+
+\textbf{Camp:} Cottonwood Campground, inside the park. Bison walk through, spacious sites,
+flush toilets, no showers. Reserve on recreation.gov.
+
+\includegraphics[width=0.7\linewidth]{images/makoshika.jpg}
+% \tripimg{Makoshika State Park, Montana badlands}{makoshika.jpg}{Wikimedia Commons}
+
+\includegraphics[width=0.7\linewidth]{images/troosevelt.jpg}
+% \tripimg{Painted Canyon, Theodore Roosevelt National Park}{troosevelt.jpg}{NPS, public domain}
+
+% ============================================================
+\newpage\section{Day 7 \textnormal{\color{slate}\large -- Medora to Bismarck, ND}}
+Drive east on I-94. Stop at \textbf{Fort Abraham Lincoln State Park} near Mandan for the
+reconstructed cavalry post and Custer's house.
+
+\subsection*{New optional detour: Enchanted Highway and Salem Sue}
+The \textbf{Enchanted Highway} is a 32-mile run of giant scrap-metal sculptures off I-94
+exit 72 near Gladstone. Quirky and fun, but it adds about 1.5 hours. Farther east,
+\textbf{Salem Sue}, the world's largest Holstein cow, stands over New Salem for a two-minute
+photo stop right off the interstate.
+
+\textbf{Camp:} General Sibley Park and Campground, large private sites, clean showers, trails.
+Phone 701-222-1844.
+
+\includegraphics[width=0.86\linewidth]{images/enchanted.jpg}
+% \tripimg{Geese in Flight, Enchanted Highway}{enchanted.jpg}{Wikimedia Commons}
+
+% ============================================================
+\newpage\section{Day 8 \textnormal{\color{slate}\large -- Bismarck to Minneapolis}}
+The long day home: about 7.5 hours and 560 miles east on I-94. Break it with a coffee or
+lunch stop in Fargo. If you would rather keep every day under 5 hours, split this into a
+Fargo overnight and turn the trip into 9 days.
+
+\begin{tipbox}{Optional: keep it to 5 hours a day}
+Spend Day 8 driving Bismarck to Fargo (about 3.5 hr), camp or stay over, then finish Fargo to
+Minneapolis (about 3.5 hr) on Day 9.
+\end{tipbox}
+
+\vspace{4pt}
+
+% ============================================================
+\section*{\color{trailgreen}Campsite directory}
+\renewcommand{\arraystretch}{1.3}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{4.3cm} >{\raggedright\arraybackslash}p{4.6cm} c c@{}}
+\toprule
+\textbf{Campground} & \textbf{Location} & \textbf{Rating} & \textbf{Booking} \\
+\midrule
+\endhead
+American Creek & Chamberlain, SD & 4.6 & Phone / web \\
+Cedar Pass & Badlands NP (Interior, SD) & 4.1 & Concession / web \\
+Black Hills Sawtooth & Hill City, SD & 5.0 & Phone / web \\
+Belle Fourche River & Devils Tower NM, WY & 4.7 & First come \\
+Cottonwood & Theodore Roosevelt NP, ND & 4.7 & recreation.gov \\
+General Sibley Park & Bismarck, ND & 4.7 & Phone / web \\
+\bottomrule
+\end{longtable}
+
+\begin{tipbox}{Booking checklist}
+\begin{itemize}
+\item Reserve Cedar Pass and Cottonwood as soon as your dates lock; in-park sites fill first.
+\item Belle Fourche is first come, first served. Arrive before 1 PM.
+\item Reserve Mount Rushmore parking and any Wind Cave tour online in advance.
+\item Pack a warm bag and a wind layer. August nights can drop into the 40s F.
+\end{itemize}
+\end{tipbox}
+
+\vspace{6pt}
+
+\end{document}
